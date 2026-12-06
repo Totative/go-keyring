@@ -4,8 +4,8 @@ Package `keyring` is one credential store for a Go desktop app: the OS keyring t
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH. The `windows-latest` test job is the only place
+`gate` is the command. Each override in `.gate.toml` except `test` (the per-package coverage floor) is there
+because a runner cannot resolve that check from PATH. The `windows-latest` test job is the only place
 Windows-only behaviour runs; `flatpak_test.go` and `live_linux_test.go` are Linux-only, `live_windows_test.go` runs only there, and the live tests need `KEYRING_LIVE=1`.
 
 ## Shape
