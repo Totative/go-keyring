@@ -4,8 +4,7 @@ Package `keyring` is one credential store for a Go desktop app: the OS keyring t
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH. The `windows-latest` test job is the only place
+`gate` is the command. The `windows-latest` test job is the only place
 Windows-only behaviour runs; `flatpak_test.go` and `live_linux_test.go` are Linux-only, `live_windows_test.go` runs only there, and the live tests need `KEYRING_LIVE=1`.
 
 ## Shape
@@ -31,3 +30,4 @@ Windows-only behaviour runs; `flatpak_test.go` and `live_linux_test.go` are Linu
 | `errors.go` | Sentinels, `ZalandoVersion`, `classify` |
 | `flatpak.go` | The Flatpak store: location, migrations, host adoption, seal and unseal, folder checks |
 | `dirowner_unix.go`, `dirowner_other.go` | The folder-owner check |
+| `readindir_linux.go`, `readindir_other.go` | Reading a file through the already-checked folder fd |
