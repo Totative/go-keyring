@@ -14,7 +14,7 @@ require (
 	github.com/Rethunk-Tech/go-desktopenv v0.9.3
 	github.com/Rethunk-Tech/go-safefs v0.10.0
 	github.com/danieljoos/wincred v1.2.3
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 )
 
 require (

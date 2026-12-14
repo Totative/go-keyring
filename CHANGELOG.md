@@ -6,6 +6,10 @@ Notable changes to `go-keyring`. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- zalando/go-keyring v0.2.9; `ZalandoVersion` is now `v0.2.9` (live Secret Service tests pass).
+
 ## [0.4.0] - 2026-12-14
 
 ### Fixed
