@@ -8,6 +8,7 @@ Notable changes to `go-keyring`. The format follows
 
 ### Fixed
 
+- dbus-broker's "The name is not activatable" is now `ErrNoProvider`, so a machine without a running Secret Service gets that error and not a raw D-Bus message.
 - Moving a plain `secrets.json` to the host keyring no longer copies the sign-out tombstones v0.3.0 wrote into it. The host keyring refuses their NUL byte, so the move failed on every call. A tombstone now deletes the host item it names.
 
 ### Added
