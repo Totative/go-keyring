@@ -35,7 +35,7 @@ var (
 )
 
 // ZalandoVersion is the zalando/go-keyring version this release's live tests ran against.
-const ZalandoVersion = "v0.2.8"
+const ZalandoVersion = "v0.2.9"
 
 // unlockFailed is the text zalando gives when an unlock prompt is dismissed.
 const unlockFailed = "failed to unlock correct collection"
