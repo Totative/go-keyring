@@ -6,6 +6,8 @@ Notable changes to `go-keyring`. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
 ### Fixed
 
 - dbus-broker's "The name is not activatable" is now `ErrNoProvider`, so a machine without a running Secret Service gets that error and not a raw D-Bus message.
