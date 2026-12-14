@@ -41,6 +41,10 @@ func TestClassify(t *testing.T) {
 	if got := classify(missing); !errors.Is(got, ErrNoProvider) || !errors.Is(got, missing) {
 		t.Fatalf("no provider: %v", got)
 	}
+	broker := errors.New("The name is not activatable")
+	if got := classify(broker); !errors.Is(got, ErrNoProvider) {
+		t.Fatalf("dbus-broker: %v", got)
+	}
 	dismissed := errors.New("failed to unlock correct collection '/x'")
 	got := classify(dismissed)
 	if !errors.Is(got, ErrLocked) || !errors.Is(got, dismissed) || errors.Is(got, ErrNoProvider) {

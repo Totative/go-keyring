@@ -45,6 +45,8 @@ var noProvider = []string{
 	"org.freedesktop.DBus.Error.ServiceUnknown",
 	"org.freedesktop.DBus.Error.NameHasNoOwner",
 	"org.freedesktop.DBus.Error.NoServer",
+	// dbus-broker answers ServiceUnknown with this text alone, and godbus drops the error name from Error().
+	"is not activatable",
 	"couldn't determine address of session bus",
 	"dbus-launch",
 }
